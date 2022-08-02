@@ -7,34 +7,22 @@
 * After being logged in users will be directed to their home page and a profile dropdown button will appear in the nav.
 
 
-# Live Chat
-* Logged-in users can POST messages 
+## Live Chat
+### All CRUD from other users will display as it happens with no refresh necessary.
+* Logged-in users can GET messages.
+* Logged-in users can POST messages.
+* Logged-in users can UPDATE their own messages.
+* Logged-in users can DELETE their own messages.
 
-# Channels
 
-    Channels are topic-specific groups
-    User should be able to subscribe to channels
-    User should see all channels they are subscribed to
-    All members of the channel should be able to see messages from all other members
-    Stretch goal: Implement event-based fetching on scroll
-    Stretch goal: Users can reply in the thread.
-    Stretch goal: Private, Public channels?
+## Channels
+* Logged-in users can GET all the channels they are in.
+* Logged-in users can POST new channels.
+* Logged-in users can UPDATE their own channels.
+* Logged-in users can DELETE their own channels.
 
-Direct Message
-
-    User should be able to see a list of contacts who are available on slack.
-        so that the user can start a 1:1 chat with anyone of them.
-    User should also be able to search for a contact from a list.
-    User should be able to see a list of all chat threads on the sidebar so that the user can quickly resume previous chats.
-    Stretch goal: User should be able to save(bookmark) the message
-    Stretch goal: Show typing ... message to the group members, when the user is typing
-
-Multi-Person DM (Groups)
-
-    User should be able to create a group of contacts with a name and description
-        so that users can chat simultaneously in one chat thread.
-    User should be able to see a list of all groups, the user is a member of
-        so that the user can send messages in any group.
-    Only users in the group chat should be able to see these messages
-    Stretch goal: User should be able to save(bookmark) the message
-    Stretch goal: Show typing ... message to the group members, when the user is typing
+## Bonus
+* Direct Message
+* Teams/Multi-Person DM
+* Search Messages
+* Notifications

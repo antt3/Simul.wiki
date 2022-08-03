@@ -18,4 +18,4 @@
 
 - As a logged-in user, I want to create, edit, and delete my messages easily through a modal.
 
-### As a logged-in user, I want to be logout of my account and redirect to the splash page.
+- As a logged-in user, I want to be logout of my account and redirect to the splash page.

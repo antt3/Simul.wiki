@@ -1,4 +1,1 @@
-![drawSQL-export-2022-08-15_07 46](https://user-images.githubusercontent.com/95051166/184657955-6208d087-0cdc-4d47-93eb-e869a000ee26.png)
-
-
-
+![Screenshot (65)](https://user-images.githubusercontent.com/95051166/194495950-d7420cc5-94b1-4d48-942d-81d62e94f58d.png)

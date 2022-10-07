@@ -8,7 +8,7 @@
 
 
 ## Live Chat (Channel Messages & Direct Messages)
-### All CRUD from other users will display as it happens with no refresh necessary.
+### All CUD from other users will display as it happens with no refresh necessary.
 * Logged-in users can GET messages.
 * Logged-in users can POST messages.
 * Logged-in users can UPDATE their own messages.

@@ -1,27 +1,37 @@
 ## Website Screenshots
 ### Splash
-![IMG_0088](https://user-images.githubusercontent.com/95051166/218296356-e71ad177-c14f-4cd3-9cc1-16dfd47ad16b.jpg)
+![IMG_0098](https://user-images.githubusercontent.com/95051166/219807519-27e18a66-da9a-4242-ba8c-5e4cc978cca7.jpg)
+
 ### Sign In
-![IMG_0086](https://user-images.githubusercontent.com/95051166/218296450-30fba13e-21f6-417f-a54d-f575ab6195f3.jpg)
+![IMG_0099](https://user-images.githubusercontent.com/95051166/219807394-0c28e39d-35ca-414f-af42-8fd7f630f5c1.jpg)
+
 ### Sign Up
-![IMG_0087](https://user-images.githubusercontent.com/95051166/218296394-e7839fe4-00bf-470f-b6a7-22f4165c3bdc.jpg)
+![IMG_0100](https://user-images.githubusercontent.com/95051166/219807276-282d113e-7fb5-4490-b4a6-8bff0f138bc8.jpg)
+
 ### Channel Page
-![IMG_0075](https://user-images.githubusercontent.com/95051166/218295685-2e8b47e0-34b5-4578-b811-636315b10197.jpg)
+![IMG_0101](https://user-images.githubusercontent.com/95051166/219806978-7d342319-e11c-432b-928f-e54b35d25123.jpg)
+
 ### Direct Message Page
-![IMG_0080](https://user-images.githubusercontent.com/95051166/218295797-4beda0c7-6a06-4f14-b203-654524e5f4d8.jpg)
+![IMG_0102](https://user-images.githubusercontent.com/95051166/219806252-370a0163-0fe4-4e8b-8653-f1c4cf4f844a.jpg)
+
 ### Edit Message
-![IMG_0084](https://user-images.githubusercontent.com/95051166/218296458-fa8aa328-8ad1-4997-b9a9-7cb7e77a80bd.jpg)
+![IMG_0103](https://user-images.githubusercontent.com/95051166/219806093-5c1138e8-d7e7-4800-a410-96b56f810e0c.jpg)
+
 ### Delete Message
-![IMG_0085](https://user-images.githubusercontent.com/95051166/218296431-9112251c-abd3-4024-86de-ef38e8ab354b.jpg)
+![IMG_0104](https://user-images.githubusercontent.com/95051166/219805498-f0b0cb67-af32-41c9-a3ca-6364ee6b5764.jpg)
+
 ### New Channel
-![IMG_0081](https://user-images.githubusercontent.com/95051166/218296487-cb05d9d2-8b75-4b4b-aa03-711bbfc60f2b.jpg)
+![IMG_0105](https://user-images.githubusercontent.com/95051166/219806751-068b5e61-a412-4af4-a492-a25d0524ea3e.jpg)
+
 ### Edit Channel
-![IMG_0082](https://user-images.githubusercontent.com/95051166/218296524-9f47e8a4-24f9-44e2-b78b-db72e2e65e94.jpg)
+![IMG_0106](https://user-images.githubusercontent.com/95051166/219805564-7c0938db-26a0-47ef-b8f4-9739825da3e3.jpg)
+
 ### Delete Channel
-![IMG_0083](https://user-images.githubusercontent.com/95051166/218296468-36ccbd3d-c6fd-4031-ad08-f903689e0480.jpg)
+![IMG_0107](https://user-images.githubusercontent.com/95051166/219805651-219407f3-5951-4038-aacf-26f64aee4717.jpg)
+
 ### Profile
-![IMG_0077](https://user-images.githubusercontent.com/95051166/218295754-f98a6ea5-a05a-4deb-ba20-e16786dfa153.jpg)
+![IMG_0108](https://user-images.githubusercontent.com/95051166/219805420-ecd7f1c0-b41b-4583-91e7-3c0af92ea3d7.jpg)
+
 ### Users
-![IMG_0079](https://user-images.githubusercontent.com/95051166/218295719-fe5c6598-f5d3-49d5-b14b-ea4fedd9181f.jpg)
+
 ### Search
-![IMG_0078](https://user-images.githubusercontent.com/95051166/218295763-2da32374-b48d-4204-a46d-4048405e7f11.jpg)

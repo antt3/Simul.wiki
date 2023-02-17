@@ -29,9 +29,11 @@
 ### Delete Channel
 ![IMG_0107](https://user-images.githubusercontent.com/95051166/219805651-219407f3-5951-4038-aacf-26f64aee4717.jpg)
 
-### Profile
-![IMG_0108](https://user-images.githubusercontent.com/95051166/219805420-ecd7f1c0-b41b-4583-91e7-3c0af92ea3d7.jpg)
+### Search
+![IMG_0111](https://user-images.githubusercontent.com/95051166/219810392-fb074d22-ccc1-4bce-a261-0eddb04bd7a5.jpg)
 
 ### Users
+![IMG_0112](https://user-images.githubusercontent.com/95051166/219810465-c872595e-af4a-4c8c-afbe-ed8e361569de.jpg)
 
-### Search
+### Profile
+![IMG_0108](https://user-images.githubusercontent.com/95051166/219805420-ecd7f1c0-b41b-4583-91e7-3c0af92ea3d7.jpg)
